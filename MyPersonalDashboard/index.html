@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div>
+            <h1>My Personal Dashboard</h1>
+            <p id="greeting">Loading your dashboard...</p>
+        </div>
+        <span class="status">● Online Dashboard</span>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-card">
+            <h2>Welcome Back!</h2>
+            <p>Stay organized, track your progress, and manage your goals.</p>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Remaining</h3>
+                <p id="remainingTasks">0</p>
+            </div>
+        </section>
+
+        <section class="task-section">
+            <h2>My Dashboard Items</h2>
+
+            <p id="loading">Loading dashboard items...</p>
+            <p id="error" class="error" role="alert"></p>
+
+            <div id="itemsList" class="items-list"></div>
+        </section>
+
+        <section class="add-section">
+            <h2>Add a New Item</h2>
+
+            <form id="itemForm">
+                <input
+                    type="text"
+                    id="itemTitle"
+                    placeholder="Enter item title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="itemCategory"
+                    placeholder="Enter category"
+                    required
+                >
+
+                <button type="submit">Add Item</button>
+            </form>
+
+            <p id="formMessage" aria-live="polite"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>INFO 350 | Full-Stack Dashboard Capstone | 2026</p>
+    </footer>
+
+    <script src="dashboard_project.js"></script>
+
+</body>
+</html>
